@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Pot construction (main pot + side pots) and pot distribution.
  *

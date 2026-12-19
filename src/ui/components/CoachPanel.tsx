@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Collapsible learning panel above the action buttons:
  *  - your current hand in words (or the preflop strength label)

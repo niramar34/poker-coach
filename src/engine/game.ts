@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * No-Limit Texas Hold'em game engine — pure state machine, no UI.
  *

@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 import { describe, expect, it } from 'vitest';
 import { countOuts, parseCards, preflopClass, potOdds, seededRng, legalActions, applyAction } from '../src/engine';
 import { getHint, reviewDecision } from '../src/coach/hints';

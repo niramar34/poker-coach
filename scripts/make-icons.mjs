@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 // Renders public/icons/icon.svg to the PNG sizes needed by Android/iOS.
 // Usage: node scripts/make-icons.mjs   (needs Playwright + Chromium available)
 import { createRequire } from 'node:module';

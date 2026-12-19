@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Large randomized simulations. These check invariants that must hold in
  * every hand, no matter what players do:

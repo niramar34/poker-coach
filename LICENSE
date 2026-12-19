@@ -1,0 +1,12 @@
+Copyright (c) 2026 Nir Amar. All rights reserved.
+
+Poker Coach, including its name, logo, visual design, lessons, quizzes,
+written content and source code, is the property of Nir Amar.
+
+No permission is granted to copy, modify, publish, distribute, sublicense,
+sell or create derivative works from any part of this software or its
+content, in whole or in part, without prior written permission from the
+copyright holder.
+
+Third-party components keep their own licenses: React, ReactDOM, Vite and
+Vitest (MIT), and TypeScript (Apache License 2.0).

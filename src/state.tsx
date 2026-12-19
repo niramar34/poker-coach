@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * App-wide state: settings, learning progress, stats and the saved game,
  * persisted to localStorage. Exposed through a React context.

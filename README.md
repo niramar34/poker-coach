@@ -140,3 +140,7 @@ of `en.ts`, and a test checks that lessons and quizzes match between languages.
 
 Edit `public/icons/icon.svg`, then run `node scripts/make-icons.mjs`
 (needs the `playwright` package and its Chromium).
+
+## Copyright
+
+© 2026 Nir Amar. All rights reserved. Poker Coach's name, logo, design, lessons, content and code may not be copied or reused without written permission. See [LICENSE](LICENSE).

@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * The table screen: runs the game loop on top of the pure engine.
  *  - bots act after a short "thinking" delay

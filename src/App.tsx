@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /** Root component: providers + screen routing. */
 import { AppProvider } from './state';
 import { useRoute } from './ui/router';

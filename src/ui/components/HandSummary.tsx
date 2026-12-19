@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Post-hand summary: who won what, the showdown, feedback on each of the
  * player's decisions, and the optional "Why did the bot do that?" reveal.

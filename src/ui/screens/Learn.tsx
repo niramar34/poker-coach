@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /** Learning path map, lesson viewer, quiz and lessons library. */
 import { useMemo, useState } from 'react';
 import { defaultRng, evaluate, shuffle } from '../../engine';

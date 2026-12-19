@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Odds helpers for the coach and the bots:
  *  - outs counting on the flop / turn

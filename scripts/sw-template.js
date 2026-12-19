@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /* Service worker for Poker Coach (generated at build time from scripts/sw-template.js).
  * Strategy:
  *  - On install: precache every file of the build (the app works fully offline after the first visit).

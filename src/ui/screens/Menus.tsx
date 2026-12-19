@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /** Home, New-game setup, Stats, Glossary and Settings screens. */
 import { useMemo, useState } from 'react';
 import { createTable, defaultRng, startHand, type BlindLevel, type GameMode } from '../../engine';
@@ -6,6 +7,7 @@ import { useApp, type AnimSpeed } from '../../state';
 import { isDifficultyUnlocked, DIFFICULTY_UNLOCK, STAGE_COUNT } from '../../learn/path';
 import type { MistakeTag } from '../../coach/hints';
 import { navigate } from '../router';
+import { COPY_YEAR, APP_VERSION } from '../../credits';
 import { ScreenHeader, Segmented, Toggle, CardRow, ConfirmButton, fmt } from '../components/common';
 
 // ---------------------------------------------------------------------------
@@ -32,6 +34,7 @@ export function HomeScreen() {
         </div>
       </nav>
       <p className="fine">{t('playMoneyNote')}</p>
+      <p className="fine credit">{t('copyright', { year: COPY_YEAR })}</p>
     </div>
   );
 }
@@ -251,7 +254,15 @@ export function SettingsScreen() {
         <h2>{t('about')}</h2>
         <p className="muted">{t('aboutText')}</p>
         <p className="muted">{t('installHint')}</p>
-        <p className="muted">{t('version')} 1.0.0</p>
+      </section>
+
+      <section className="panel credits">
+        <img src="./icons/icon.svg" alt="" width={44} height={44} />
+        <strong>{t('appName')}</strong>
+        <span className="muted">{t('createdBy')}</span>
+        <small>{t('copyright', { year: COPY_YEAR })}</small>
+        <small>{t('noCopy')}</small>
+        <small className="ver">{t('appName')} v{APP_VERSION}</small>
       </section>
     </div>
   );

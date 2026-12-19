@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Situation analysis shared by the bots, the hint system and the post-hand
  * review. Turns a GameState + seat into plain numbers (equity, pot odds,

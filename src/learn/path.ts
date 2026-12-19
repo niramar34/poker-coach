@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Learning path rules: unlocking, stars, and generated quiz questions.
  * Lesson content itself lives in the translation files (src/i18n).

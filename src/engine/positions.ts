@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Position names (UTG, MP, HJ, CO, BTN, SB, BB) for a table of 2–9 active players.
  *

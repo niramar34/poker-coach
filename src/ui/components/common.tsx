@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /** Small shared UI components. */
 import { Fragment, useEffect, useState, type ReactNode, type CSSProperties } from 'react';
 import { parseCards, rankOf, suitOf, SUIT_SYMBOLS, type Card } from '../../engine';

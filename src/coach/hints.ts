@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * The coach: suggests an action with plain-language reasons, and grades the
  * player's decisions after the fact.

@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Shapes of the translation files. `en.ts` is the reference: `he.ts` must
  * provide exactly the same UI keys (TypeScript enforces this).

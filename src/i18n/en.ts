@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * English translations: all UI text, lessons, quizzes and the glossary.
  * Edit freely — keys must stay the same in he.ts.
@@ -256,6 +257,9 @@ const ui = {
   about: 'About',
   aboutText: 'Poker Coach is a free learning tool. Play money only, no ads, no accounts. Everything is stored on this device.',
   version: 'Version',
+  createdBy: 'Created by Nir Amar',
+  copyright: '© {year} Nir Amar. All rights reserved.',
+  noCopy: 'The Poker Coach name, logo, design, lessons and code may not be copied or reused without permission.',
 
   // Hint reasons
   'hint.class.premium': '{hand} is a premium starting hand.',

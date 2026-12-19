@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * The oval poker table seen from above: seats around the rail (the user is
  * always at the bottom), community cards and pot in the centre, bets in

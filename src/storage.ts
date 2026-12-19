@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * localStorage persistence. Every access is wrapped in try/catch: storage can
  * be unavailable (private mode, quota exceeded, disabled cookies) and the app

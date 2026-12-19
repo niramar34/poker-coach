@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Tiny synthesized sound effects via the Web Audio API — no audio files,
  * nothing to download, works offline. Muted from Settings.

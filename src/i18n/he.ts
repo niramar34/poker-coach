@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Hebrew translations (RTL). Core poker terms (Fold, Call, Raise, Check,
  * All-in, Small Blind, Big Blind, Dealer, Flop, Turn, River…) are kept in
@@ -249,6 +250,9 @@ const ui: Record<UIKey, string> = {
   about: 'אודות',
   aboutText: 'מאמן פוקר הוא כלי למידה חינמי. כסף משחק בלבד, בלי פרסומות ובלי חשבונות. הכול נשמר במכשיר הזה.',
   version: 'גרסה',
+  createdBy: 'נוצר על ידי ניר עמר',
+  copyright: '© {year} ניר עמר. כל הזכויות שמורות.',
+  noCopy: 'אין להעתיק או לעשות שימוש חוזר בשם מאמן פוקר, בלוגו, בעיצוב, בשיעורים או בקוד ללא רשות.',
 
   'hint.class.premium': '{hand} היא יד פתיחה פרימיום.',
   'hint.class.strong': '{hand} היא יד פתיחה חזקה.',

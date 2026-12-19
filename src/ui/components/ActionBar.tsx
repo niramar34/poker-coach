@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Action buttons at the bottom of the table: Fold / Check-Call / Bet-Raise,
  * with a bet-sizing panel (slider + Min, ½ pot, ¾ pot, Pot, All-in).

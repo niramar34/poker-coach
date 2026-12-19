@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 import {
   createTable, startHand, seededRng, parseCards, type GameState, type TableConfig, type Card,
 } from '../src/engine';

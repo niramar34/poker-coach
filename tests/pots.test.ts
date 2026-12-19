@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 import { describe, expect, it } from 'vitest';
 import { applyAction, computePots, splitPot, totalChips } from '../src/engine';
 import { setupHand } from './helpers';

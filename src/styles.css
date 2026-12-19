@@ -1,3 +1,4 @@
+/* Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited. */
 /* =========================================================================
    Poker Coach — styles
    Mobile-first (360–430px portrait), dark casino palette, high contrast.
@@ -479,3 +480,10 @@ h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
 @media (min-width: 700px) {
   #root { max-width: 640px; }
 }
+
+/* Credits (Home footer, Settings → About) */
+.fine.credit { margin-top: 0; font-size: 12px; }
+.panel.credits { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
+.panel.credits img { border-radius: 10px; margin-bottom: 4px; }
+.panel.credits small { color: var(--muted); font-size: 12px; line-height: 1.4; }
+.panel.credits .ver { margin-top: 6px; }

@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Random number helpers. The engine never calls Math.random directly:
  * every function that needs randomness takes an `Rng`, so tests can use a

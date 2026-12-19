@@ -1,3 +1,4 @@
+// Poker Coach © 2026 Nir Amar. All rights reserved. Unauthorised copying or reuse is prohibited.
 /**
  * Minimal hash router (#table, #lesson-3 …). Hash routing works on any static
  * host (GitHub Pages included) and keeps the Android back button useful.
